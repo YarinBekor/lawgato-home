@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/hebrew.html",
+      "destination": "/hebrew",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/hebrew",
+      "destination": "/hebrew.html"
+    }
+  ]
+}
