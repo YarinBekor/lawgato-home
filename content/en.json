@@ -1,0 +1,93 @@
+{
+  "navigation": "Main navigation",
+  "homeLink": "Home",
+  "productLink": "Product",
+  "pricingLink": "Pricing",
+  "how": "How it works",
+  "plansLink": "View plans",
+  "compare": "Compare plans and pricing",
+  "featuresLabel": "How Lawgato works",
+  "home": {
+    "title": "Lawgato | Protect client information",
+    "description": "Lawgato helps legal teams review and redact sensitive client details before sharing text with AI.",
+    "intro": "Review and redact client details in intake notes, case summaries, and correspondence before sharing them with AI.",
+    "audience": "AI privacy for law firms",
+    "use": "when you use",
+    "prefix": "",
+    "models": "ChatGPT, Claude, or Gemini.",
+    "features": {
+      "before": {
+        "heading": "Replace real details with placeholders",
+        "text": "Lawgato replaces names and phone numbers with labels like “Client name” and “Phone number” so you can use AI without revealing your client’s identity."
+      },
+      "after": {
+        "heading": "Works with all major AI tools",
+        "text": "Keep using ChatGPT, Claude and Gemini in your browser as part of your everyday work."
+      },
+      "audit": {
+        "heading": "See how your firm uses AI",
+        "text": "Review your team’s AI activity in the audit log and see when Lawgato masked identifying details."
+      }
+    },
+    "headline": "Protect client information",
+    "punctuation": ".",
+    "demo": "See the demo"
+  },
+  "product": {
+    "title": "How Lawgato works | Lawgato",
+    "description": "Learn how Lawgato helps law firms protect client information when using AI tools.",
+    "intro": "Lawgato detects identifying details in your prompts and replaces them with placeholders before you send them.",
+    "heading": "Review before you share.",
+    "features": {
+      "before": {
+        "heading": "Spot sensitive details",
+        "text": "See which parts of a draft have been flagged for review."
+      },
+      "after": {
+        "heading": "Review the redactions",
+        "text": "Check the suggested replacements against the original text."
+      },
+      "audit": {
+        "heading": "Share the reviewed text",
+        "text": "Use the version you’ve reviewed in your AI workflow."
+      }
+    }
+  },
+  "pricing": {
+    "title": "Plans and pricing | Lawgato",
+    "description": "Compare Lawgato’s Free, Pro and Enterprise plans.",
+    "intro": "Choose a plan for individual use or oversee AI use across your firm.",
+    "heading": "Plans and pricing",
+    "label": "Compare plans",
+    "note": "These plans are a preview. Registration and payments are not yet available.",
+    "forever": "forever",
+    "monthly": "per month",
+    "custom": "Custom pricing",
+    "Free": {
+      "summary": "Try the browser extension.",
+      "items": [
+        "50 redactions per week",
+        "Redact up to 3 files per week",
+        "Chrome and Edge extension",
+        "Redaction log"
+      ]
+    },
+    "Pro": {
+      "summary": "For everyday AI use.",
+      "items": [
+        "7-day free trial",
+        "Unlimited message redactions",
+        "Unlimited file redactions",
+        "Redaction log"
+      ]
+    },
+    "Enterprise": {
+      "summary": "For firms that need central oversight.",
+      "items": [
+        "Everything in Pro",
+        "Firm-wide oversight of AI use",
+        "A plan tailored to your firm"
+      ]
+    }
+  }
+}

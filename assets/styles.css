@@ -15,6 +15,7 @@
 }
 
 :root {
+  scrollbar-gutter: stable;
   --body-font: Rubik, Arial, sans-serif;
   --paper: #fff;
   --ink: #272838;
@@ -27,6 +28,21 @@
   --weight: 700;
   --mobile-size: 6.65vw;
   --tracking: -.5px;
+}
+
+html:lang(en) {
+  --body-font: Inter, Arial, sans-serif;
+  --heading: "Hedvig Letters Serif", Georgia, serif;
+  --weight: 400;
+  --tracking: -.04em;
+}
+
+html:lang(en) .header-button { min-width: 8.5rem; padding-inline: 12px; }
+html:lang(en) h1 { letter-spacing: -.055em; line-height: 1.02; }
+html:lang(en) .button, html:lang(en) .audience { font-weight: 600; }
+
+@media (min-width: 701px) {
+  html:lang(en) .hero:not(.detail-hero) h1 { font-size: clamp(2.25rem, 5.4vw, 4.5rem); }
 }
 
 * { box-sizing: border-box; }
@@ -61,16 +77,16 @@ section, #audit { scroll-margin-top: 88px; }
   gap: 24px;
 }
 
-.brand { grid-column: -2; grid-row: 1; justify-self: end; }
+.brand { grid-column: 1; grid-row: 1; justify-self: start; }
 .brand img { display: block; }
 
 nav {
   grid-column: 2;
   grid-row: 1;
-  display: flex;
-  align-items: center;
-  gap: 22px;
-  padding: 12px 19px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  padding: 4px;
   border: 1px solid var(--line);
   border-radius: 17px;
   background: #faf9fbcc;
@@ -81,19 +97,16 @@ nav {
   white-space: nowrap;
 }
 
-nav a:hover { color: var(--accent-ink); }
-
-nav [aria-current="page"]::before {
-  content: "•";
-  margin-inline-end: 8px;
-  color: var(--accent);
+nav a {
+  display: grid;
+  place-items: center;
+  min-height: 36px;
+  padding-inline: 12px;
+  border-radius: 11px;
 }
 
-nav a[href="#product"]::after {
-  content: "✦";
-  margin-inline-start: 8px;
-  color: var(--accent);
-}
+nav a:hover { background: var(--tint); color: var(--accent-ink); }
+nav a[aria-current="page"] { background: #f8e6ed; color: var(--accent-ink); }
 
 .button {
   display: inline-flex;
@@ -107,7 +120,7 @@ nav a[href="#product"]::after {
   white-space: nowrap;
 }
 
-.header-button { grid-column: 1; grid-row: 1; justify-self: start; border: 1px solid var(--line); }
+.header-button { grid-column: -2; grid-row: 1; justify-self: end; min-width: 7.875rem; border: 1px solid var(--line); }
 .header-button:hover { background: var(--tint); }
 
 .hero {
@@ -202,7 +215,7 @@ h1 {
 @media (max-width: 700px) {
   section, #audit { scroll-margin-top: 136px; }
   .header-inner { width: calc(100% - 32px); grid-template-columns: auto 1fr; gap: 8px 16px; padding-block: 12px; }
-  nav { grid-row: 2; grid-column: 1 / -1; justify-self: center; gap: 18px; }
+  nav { grid-row: 2; grid-column: 1 / -1; justify-self: center; }
   h1 { font-size: clamp(1.375rem, var(--mobile-size), 2.5rem); }
   .hero { padding-inline: 14px; }
   .product { width: calc(100% - 32px); }
@@ -211,4 +224,59 @@ h1 {
     grid-template-areas: "copy" "media";
   }
   .feature-media { border-radius: 15px; }
+}
+
+.detail-hero h1 {
+  font-size: clamp(2rem, 4.7vw, 3.75rem);
+  text-wrap: balance;
+}
+
+.detail-action { text-align: center; padding-block-start: 24px; }
+
+.pricing {
+  width: min(100% - 32px, 1060px);
+  margin-inline: auto;
+  padding-block-end: 72px;
+}
+
+.plan-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.plan {
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: #faf9fb;
+}
+
+.plan-pro {
+  border-color: #dba5b5;
+  background: var(--tint);
+}
+.plan h2 { font-size: 1.25rem; }
+.plan-price {
+  margin: 12px 0 4px;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+.plan-price span { font-size: .875rem; font-weight: 400; }
+.plan-custom { font-size: clamp(1.65rem, 3vw, 2.4rem); }
+.plan-summary, .pricing-note { color: var(--secondary); }
+.plan-summary { margin: 12px 0 18px; }
+.plan ul {
+  margin: 0;
+  padding: 14px 0 0;
+  padding-inline-start: 1.2rem;
+  border-top: 1px solid var(--line);
+}
+.plan li { margin-block: 8px; }
+.plan li::marker { color: var(--accent-ink); }
+.pricing-note { margin: 24px auto 0; text-align: center; font-size: .875rem; }
+
+@media (max-width: 760px) {
+  .plan-grid { grid-template-columns: 1fr; }
 }

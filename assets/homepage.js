@@ -1,6 +1,7 @@
 const modelLine = document.querySelector('.model-line');
 const modelName = modelLine.querySelector('.model-name');
-const modelNames = ['ChatGPT', 'Claude', 'Gemini'];
+const suffix = modelName.dataset.suffix;
+const modelNames = ['ChatGPT', 'Claude', 'Gemini'].map(name => name + suffix);
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 let modelIndex = 0;
 let typedLetters = modelNames[0].length;

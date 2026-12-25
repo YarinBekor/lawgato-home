@@ -1,8 +1,30 @@
 {
+  "buildCommand": "node build.mjs",
+  "outputDirectory": "dist",
   "redirects": [
     {
       "source": "/hebrew.html",
       "destination": "/hebrew",
+      "permanent": true
+    },
+    {
+      "source": "/hebrew-product.html",
+      "destination": "/hebrew/product",
+      "permanent": true
+    },
+    {
+      "source": "/hebrew-pricing.html",
+      "destination": "/hebrew/pricing",
+      "permanent": true
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product",
+      "permanent": true
+    },
+    {
+      "source": "/pricing.html",
+      "destination": "/pricing",
       "permanent": true
     }
   ],
@@ -10,6 +32,22 @@
     {
       "source": "/hebrew",
       "destination": "/hebrew.html"
+    },
+    {
+      "source": "/hebrew/product",
+      "destination": "/hebrew-product.html"
+    },
+    {
+      "source": "/hebrew/pricing",
+      "destination": "/hebrew-pricing.html"
+    },
+    {
+      "source": "/product",
+      "destination": "/product.html"
+    },
+    {
+      "source": "/pricing",
+      "destination": "/pricing.html"
     }
   ]
 }
